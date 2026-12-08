@@ -31,17 +31,6 @@
             "title": "Reference area"
           },
           {
-            "name": "SEX",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Female",
-                ""
-              ]
-            },
-            "title": "Sex"
-          },
-          {
             "name": "AGE",
             "type": "string",
             "constraints": {
