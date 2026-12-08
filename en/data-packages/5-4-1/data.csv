@@ -1,22 +1,25 @@
 Year,SERIES,Reference area,Sex,UNIT_MEASURE,GeoCode,Value
-2017,Proportion of time spent on unpaid care work [5.4.1],,,Number,,21.4
-2018,Proportion of time spent on unpaid care work [5.4.1],,,Number,,20.6
-2019,Proportion of time spent on unpaid care work [5.4.1],,,Number,,17.9
-2021,Proportion of time spent on unpaid care work [5.4.1],,,Number,,17.9
-2022,Proportion of time spent on unpaid care work [5.4.1],,,Number,,17.3
-2023,Proportion of time spent on unpaid care work [5.4.1],,,Number,,19.5
-2024,Proportion of time spent on unpaid care work [5.4.1],,,Number,,17.7
-2017,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,14.6
-2018,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,13.5
-2019,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,12.1
-2021,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,12.3
-2022,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,11.9
-2023,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,13.6
-2024,Proportion of time spent on unpaid care work [5.4.1],,Male,Number,,12.6
-2017,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,26.0
-2018,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,25.3
-2019,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,22.3
-2021,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,21.8
-2022,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,21.1
-2023,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,24.0
-2024,Proportion of time spent on unpaid care work [5.4.1],,Female,Number,,23.1
+2017,Average hours per week spent on unpaid domestic and care work,,,Number,,21.4
+2018,Average hours per week spent on unpaid domestic and care work,,,Number,,20.6
+2019,Average hours per week spent on unpaid domestic and care work,,,Number,,18.2
+2021,Average hours per week spent on unpaid domestic and care work,,,Number,,17.9
+2022,Average hours per week spent on unpaid domestic and care work,,,Number,,17.3
+2023,Average hours per week spent on unpaid domestic and care work,,,Number,,19.5
+2024,Average hours per week spent on unpaid domestic and care work,,,Number,,18.7
+2025,Average hours per week spent on unpaid domestic and care work,,,Number,,19.1
+2017,Average hours per week spent on unpaid domestic and care work,,Male,Number,,14.6
+2018,Average hours per week spent on unpaid domestic and care work,,Male,Number,,13.5
+2019,Average hours per week spent on unpaid domestic and care work,,Male,Number,,16.2
+2021,Average hours per week spent on unpaid domestic and care work,,Male,Number,,12.3
+2022,Average hours per week spent on unpaid domestic and care work,,Male,Number,,11.9
+2023,Average hours per week spent on unpaid domestic and care work,,Male,Number,,13.6
+2024,Average hours per week spent on unpaid domestic and care work,,Male,Number,,12.6
+2025,Average hours per week spent on unpaid domestic and care work,,Male,Number,,12.7
+2017,Average hours per week spent on unpaid domestic and care work,,Female,Number,,26.0
+2018,Average hours per week spent on unpaid domestic and care work,,Female,Number,,25.3
+2019,Average hours per week spent on unpaid domestic and care work,,Female,Number,,26.7
+2021,Average hours per week spent on unpaid domestic and care work,,Female,Number,,21.8
+2022,Average hours per week spent on unpaid domestic and care work,,Female,Number,,21.1
+2023,Average hours per week spent on unpaid domestic and care work,,Female,Number,,23.6
+2024,Average hours per week spent on unpaid domestic and care work,,Female,Number,,22.6
+2025,Average hours per week spent on unpaid domestic and care work,,Female,Number,,23.7

@@ -1,7 +1,39 @@
-Year,SERIES,Reference area,Sex,UNIT_MEASURE,GeoCode,Value
-2015,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months [5.2.1],,Female,Percent,,17.6
-2020,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months [5.2.1],,Female,Percent,,30.0
-2015,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months [5.2.1],,Female,Percent,,8.3
-2020,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months [5.2.1],,Female,Percent,,19.7
-2015,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months [5.2.1],,Female,Percent,,18.5
-2020,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months [5.2.1],,Female,Percent,,23.6
+Year,SERIES,Reference area,Sex,Age,UNIT_MEASURE,GeoCode,Value
+2010,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,32.8
+2015,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,17.6
+2020,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,19.7
+2025,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,16.0
+2025,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,15 to 19 years old,Percent,,4.7
+2020,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,20 to 24 years old,Percent,,30.1
+2025,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,20 to 24 years old,Percent,,9.9
+2020,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,25 to 29 years old,Percent,,22.4
+2025,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,25 to 29 years old,Percent,,18.7
+2020,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,30 to 39 years old,Percent,,18.9
+2025,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,30 to 39 years old,Percent,,20.0
+2020,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,40 to 49 years old,Percent,,16.4
+2025,Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months,,Female,40 to 49 years old,Percent,,19.1
+2010,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,13.3
+2015,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,8.3
+2020,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,10.3
+2025,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,7.9
+2025,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,15 to 19 years old,Percent,,5.9
+2020,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,20 to 24 years old,Percent,,15.5
+2025,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,20 to 24 years old,Percent,,4.9
+2020,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,25 to 29 years old,Percent,,8.4
+2025,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,25 to 29 years old,Percent,,8.1
+2020,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,30 to 39 years old,Percent,,11.2
+2025,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,30 to 39 years old,Percent,,8.9
+2020,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,40 to 49 years old,Percent,,8.3
+2025,Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months,,Female,40 to 49 years old,Percent,,9.7
+2015,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,18.5
+2020,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,23.6
+2025,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,,Percent,,25.5
+2025,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,15 to 19 years old,Percent,,9.2
+2020,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,20 to 24 years old,Percent,,32.3
+2025,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,20 to 24 years old,Percent,,20.1
+2020,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,25 to 29 years old,Percent,,22.5
+2025,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,25 to 29 years old,Percent,,25.1
+2020,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,30 to 39 years old,Percent,,25.4
+2025,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,30 to 39 years old,Percent,,32.5
+2020,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,40 to 49 years old,Percent,,18.7
+2025,Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months,,Female,40 to 49 years old,Percent,,29.2

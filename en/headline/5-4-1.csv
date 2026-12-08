@@ -1,8 +1,9 @@
 Year,Value,GeoCode,UNIT_MEASURE,SERIES
-2017,21.4,,Number,Proportion of time spent on unpaid care work [5.4.1]
-2018,20.6,,Number,Proportion of time spent on unpaid care work [5.4.1]
-2019,17.9,,Number,Proportion of time spent on unpaid care work [5.4.1]
-2021,17.9,,Number,Proportion of time spent on unpaid care work [5.4.1]
-2022,17.3,,Number,Proportion of time spent on unpaid care work [5.4.1]
-2023,19.5,,Number,Proportion of time spent on unpaid care work [5.4.1]
-2024,17.7,,Number,Proportion of time spent on unpaid care work [5.4.1]
+2017,21.4,,Number,Average hours per week spent on unpaid domestic and care work
+2018,20.6,,Number,Average hours per week spent on unpaid domestic and care work
+2019,18.2,,Number,Average hours per week spent on unpaid domestic and care work
+2021,17.9,,Number,Average hours per week spent on unpaid domestic and care work
+2022,17.3,,Number,Average hours per week spent on unpaid domestic and care work
+2023,19.5,,Number,Average hours per week spent on unpaid domestic and care work
+2024,18.7,,Number,Average hours per week spent on unpaid domestic and care work
+2025,19.1,,Number,Average hours per week spent on unpaid domestic and care work

@@ -1,47 +1,62 @@
 Year,Value,GeoCode,UNIT_MEASURE,SERIES
-2014,56.4,,Percent,Proportion of Women deputies in national parliament
-2016,64.0,,Percent,Proportion of Women deputies in national parliament
-2018,61.0,,Percent,Proportion of Women deputies in national parliament
-2019,61.3,,Percent,Proportion of Women deputies in national parliament
-2020,61.3,,Percent,Proportion of Women deputies in national parliament
-2021,61.3,,Percent,Proportion of Women deputies in national parliament
-2022,61.3,,Percent,Proportion of Women deputies in national parliament
-2023,61.0,,Percent,Proportion of Women deputies in national parliament
-2024,63.8,,Percent,Proportion of Women deputies in national parliament
-2014,38.5,,Percent,Proportion of Women senates in national parliament
-2016,38.0,,Percent,Proportion of Women senates in national parliament
-2018,38.0,,Percent,Proportion of Women senates in national parliament
-2019,38.0,,Percent,Proportion of Women senates in national parliament
-2020,38.0,,Percent,Proportion of Women senates in national parliament
-2021,38.0,,Percent,Proportion of Women senates in national parliament
-2022,38.0,,Percent,Proportion of Women senates in national parliament
-2023,38.0,,Percent,Proportion of Women senates in national parliament
-2024,53.8,,Percent,Proportion of Women senates in national parliament
-2014,25.0,,Percent,Proportion of Women Governors and Mayor of Kigali City in local government
-2016,40.0,,Percent,Proportion of Women Governors and Mayor of Kigali City in local government
-2018,40.0,,Percent,Proportion of Women Governors and Mayor of Kigali City in local government
-2014,6.6,,Percent,Proportion of Women District Mayors in local government
-2016,16.7,,Percent,Proportion of Women District Mayors in local government
-2018,30.0,,Percent,Proportion of Women District Mayors in local government
-2021,29.6,,Percent,Proportion of Women District Mayors in local government
-2016,20.0,,Percent,Proportion of Women District Vice Mayors in Charge of Economic Affairs in local government
-2018,16.7,,Percent,Proportion of Women District Vice Mayors in Charge of Economic Affairs in local government
-2016,76.7,,Percent,Proportion of Women District Vice Mayors in Charge of Social Affairs in local government
-2018,66.7,,Percent,Proportion of Women District Vice Mayors in Charge of Social Affairs in local government
-2014,44.8,,Percent,Proportion of Women Districts Consultative Council in local government
-2016,45.2,,Percent,Proportion of Women Districts Consultative Council in local government
-2018,45.2,,Percent,Proportion of Women Districts Consultative Council in local government
-2021,63.0,,Percent,Proportion of Women Districts Consultative Council in local government
-2016,42.5,,Percent,Proportion of Women Sectors Consultative Council in local government
-2018,42.7,,Percent,Proportion of Women Sectors Consultative Council in local government
-2016,34.5,,Percent,Proportion of Women Cells Consultative Council in local government
-2018,41.6,,Percent,Proportion of Women Cells Consultative Council in local government
-2014,6.7,,Percent,Proportion of Women District Executive Secretaries in local government
-2016,7.0,,Percent,Proportion of Women District Executive Secretaries in local government
-2018,10.0,,Percent,Proportion of Women District Executive Secretaries in local government
-2014,9.1,,Percent,Proportion of Women Sector Executive Secretaries in local government
-2016,11.0,,Percent,Proportion of Women Sector Executive Secretaries in local government
-2018,17.0,,Percent,Proportion of Women Sector Executive Secretaries in local government
-2014,37.7,,Percent,Proportion of Women Cell Executive Secretaries in local government
-2016,35.0,,Percent,Proportion of Women Cell Executive Secretaries in local government
-2018,36.0,,Percent,Proportion of Women Cell Executive Secretaries in local government
+2001,23.0,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2003,48.8,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2008,56.3,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2013,63.7,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2018,61.3,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2021,61.3,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2024,63.7,,Percent,Proportion of seats held by women in national parliament (Chamber of Deputies)
+2003,34.0,,Percent,Proportion of seats held by women in national parliament (Senate)
+2011,38.0,,Percent,Proportion of seats held by women in national parliament (Senate)
+2018,38.0,,Percent,Proportion of seats held by women in national parliament (Senate)
+2021,38.0,,Percent,Proportion of seats held by women in national parliament (Senate)
+2023,38.0,,Percent,Proportion of seats held by women in national parliament (Senate)
+2024,53.8,,Percent,Proportion of seats held by women in national parliament (Senate)
+2014,6.7,,Percent,Proportion of seats held by women among District Mayors
+2016,16.7,,Percent,Proportion of seats held by women among District Mayors
+2017,16.1,,Percent,Proportion of seats held by women among District Mayors
+2018,26.7,,Percent,Proportion of seats held by women among District Mayors
+2021,29.6,,Percent,Proportion of seats held by women among District Mayors
+2022,29.6,,Percent,Proportion of seats held by women among District Mayors
+2023,26.7,,Percent,Proportion of seats held by women among District Mayors
+2024,23.3,,Percent,Proportion of seats held by women among District Mayors
+2017,9.7,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Economic Affairs
+2022,14.8,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Economic Affairs
+2023,14.8,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Economic Affairs
+2024,11.1,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Economic Affairs
+2017,77.4,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Social Affairs
+2022,77.8,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Social Affairs
+2023,77.8,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Social Affairs
+2024,78.6,,Percent,Proportion of seats held by women among District Vice Mayors in Charge of Social Affairs
+2016,45.2,,Percent,Proportion of seats held by women in Districts Consultative Council
+2018,45.2,,Percent,Proportion of seats held by women in Districts Consultative Council
+2021,46.0,,Percent,Proportion of seats held by women in Districts Consultative Council
+2023,46.0,,Percent,Proportion of seats held by women in Districts Consultative Council
+2016,42.5,,Percent,Proportion of seats held by women in Sectors Consultative Council
+2018,42.7,,Percent,Proportion of seats held by women in Sectors Consultative Council
+2021,48.0,,Percent,Proportion of seats held by women in Sectors Consultative Council
+2023,48.0,,Percent,Proportion of seats held by women in Sectors Consultative Council
+2016,34.5,,Percent,Proportion of seats held by women in Cells Consultative Council
+2018,41.6,,Percent,Proportion of seats held by women in Cells Consultative Council
+2021,47.0,,Percent,Proportion of seats held by women in Cells Consultative Council
+2023,47.0,,Percent,Proportion of seats held by women in Cells Consultative Council
+2017,10.3,,Percent,Proportion of seats held by women among District Executive Secretaries
+2022,11.1,,Percent,Proportion of seats held by women among District Executive Secretaries
+2023,7.4,,Percent,Proportion of seats held by women among District Executive Secretaries
+2024,19.2,,Percent,Proportion of seats held by women among District Executive Secretaries
+2014,9.1,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2016,11.0,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2017,13.7,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2018,17.0,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2021,16.0,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2022,16.4,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2023,25.5,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2024,16.8,,Percent,Proportion of seats held by women among Sector Executive Secretaries
+2014,37.7,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2016,35.0,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2017,36.1,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2018,36.0,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2021,36.0,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2022,35.8,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2023,26.3,,Percent,Proportion of seats held by women among Cell Executive Secretaries
+2024,30.8,,Percent,Proportion of seats held by women among Cell Executive Secretaries
