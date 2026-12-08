@@ -6589,8 +6589,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months [5.2.1]</common:Name>
-          <common:Description xml:lang="en">Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months [5.2.1]</common:Description>
+          <common:Name xml:lang="en">Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months</common:Name>
+          <common:Description xml:lang="en">Proportion of ever-partnered women and girls subjected to physical violence by a current or former intimate partner in the previous 12 months</common:Description>
         </structure:Code>
         <structure:Code id="VC_VAW_SEXV">
           <common:Annotations>
@@ -6617,8 +6617,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months [5.2.1]</common:Name>
-          <common:Description xml:lang="en">Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months [5.2.1]</common:Description>
+          <common:Name xml:lang="en">Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months</common:Name>
+          <common:Description xml:lang="en">Proportion of ever-partnered women and girls subjected to sexual violence by a current or former intimate partner in the previous 12 months</common:Description>
         </structure:Code>
         <structure:Code id="VC_VAW_PSYV">
           <common:Annotations>
@@ -6645,8 +6645,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months [5.2.1]</common:Name>
-          <common:Description xml:lang="en">Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months [5.2.1]</common:Description>
+          <common:Name xml:lang="en">Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months</common:Name>
+          <common:Description xml:lang="en">Proportion of ever-partnered women and girls subjected to psychological violence by a current or former intimate partner in the previous 12 months</common:Description>
         </structure:Code>
         <structure:Code id="VC_VAW_NONMARR">
           <common:Annotations>
@@ -6673,8 +6673,36 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months [5.2.2]</common:Name>
-          <common:Description xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months [5.2.2]</common:Description>
+          <common:Name xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months</common:Name>
+          <common:Description xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months</common:Description>
+        </structure:Code>
+        <structure:Code id="VC_VAW_ANY">
+          <common:Annotations>
+            <common:Annotation>
+              <common:AnnotationTitle>Indicator</common:AnnotationTitle>
+              <common:AnnotationType>Indicator</common:AnnotationType>
+              <common:AnnotationText xml:lang="en">5.2.2</common:AnnotationText>
+            </common:Annotation>
+            <common:Annotation>
+              <common:AnnotationTitle>IndicatorCode</common:AnnotationTitle>
+              <common:AnnotationType>IndicatorCode</common:AnnotationType>
+              <common:AnnotationText xml:lang="en">C050202</common:AnnotationText>
+            </common:Annotation>
+            <common:Annotation>
+              <common:AnnotationTitle>IndicatorTitle</common:AnnotationTitle>
+              <common:AnnotationType>IndicatorTitle</common:AnnotationType>
+              <common:AnnotationText xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence</common:AnnotationText>
+            </common:Annotation>
+            <common:Annotation id="@SDMX">
+              <common:AnnotationType>ORDER</common:AnnotationType>
+              <common:AnnotationText xml:lang="en">1850</common:AnnotationText>
+            </common:Annotation>
+            <common:Annotation>
+              <common:AnnotationType>RetiredSeries</common:AnnotationType>
+            </common:Annotation>
+          </common:Annotations>
+          <common:Name xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by any perpetrator in the previous 12 months</common:Name>
+          <common:Description xml:lang="en">Proportion of women and girls aged 15 years and older subjected to sexual violence by any perpetrator in the previous 12 months</common:Description>
         </structure:Code>
         <structure:Code id="SP_DYN_MRBF15">
           <common:Annotations>
@@ -6701,8 +6729,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 15 [5.3.1]</common:Name>
-          <common:Description xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 15 [5.3.1]</common:Description>
+          <common:Name xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 15</common:Name>
+          <common:Description xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 15</common:Description>
         </structure:Code>
         <structure:Code id="SP_DYN_MRBF18">
           <common:Annotations>
@@ -6729,10 +6757,10 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 18 [5.3.1]</common:Name>
-          <common:Description xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 18 [5.3.1]</common:Description>
+          <common:Name xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 18</common:Name>
+          <common:Description xml:lang="en">Proportion of women aged 20-24 years who were married or in a union before age 18</common:Description>
         </structure:Code>
-        <structure:Code id="SL_DOM_TSPDCW">
+        <structure:Code id="SL_DOM_TSPD">
           <common:Annotations>
             <common:Annotation>
               <common:AnnotationTitle>Indicator</common:AnnotationTitle>
@@ -6757,8 +6785,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of time spent on unpaid care work [5.4.1]</common:Name>
-          <common:Description xml:lang="en">Proportion of time spent on unpaid care work [5.4.1]</common:Description>
+          <common:Name xml:lang="en">Average hours per week spent on unpaid domestic and care work</common:Name>
+          <common:Description xml:lang="en">Average hours per week spent on unpaid domestic and care work</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_1">
           <common:Annotations>
@@ -6785,8 +6813,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women deputies in national parliament</common:Name>
-          <common:Description xml:lang="en">Proportion of Women deputies in national parliament</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women in national parliament (Chamber of Deputies)</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women in national parliament (Chamber of Deputies)</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_2">
           <common:Annotations>
@@ -6813,8 +6841,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women senates in national parliament</common:Name>
-          <common:Description xml:lang="en">Proportion of Women senates in national parliament</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women in national parliament (Senate)</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women in national parliament (Senate)</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_3">
           <common:Annotations>
@@ -6841,8 +6869,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women Governors and Mayor of Kigali City in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women Governors and Mayor of Kigali City in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women among District Mayors</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women among District Mayors</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_4">
           <common:Annotations>
@@ -6869,8 +6897,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women District Mayors in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women District Mayors in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women among District Vice Mayors in Charge of Economic Affairs</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women among District Vice Mayors in Charge of Economic Affairs</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_5">
           <common:Annotations>
@@ -6897,8 +6925,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women District Vice Mayors in Charge of Economic Affairs in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women District Vice Mayors in Charge of Economic Affairs in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women among District Vice Mayors in Charge of Social Affairs</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women among District Vice Mayors in Charge of Social Affairs</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_6">
           <common:Annotations>
@@ -6925,8 +6953,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women District Vice Mayors in Charge of Social Affairs in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women District Vice Mayors in Charge of Social Affairs in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women in Districts Consultative Council</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women in Districts Consultative Council</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_7">
           <common:Annotations>
@@ -6953,8 +6981,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women Districts Consultative Council in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women Districts Consultative Council in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women in Sectors Consultative Council</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women in Sectors Consultative Council</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_8">
           <common:Annotations>
@@ -6981,8 +7009,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women Sectors Consultative Council in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women Sectors Consultative Council in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women in Cells Consultative Council</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women in Cells Consultative Council</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_9">
           <common:Annotations>
@@ -7009,8 +7037,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women Cells Consultative Council in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women Cells Consultative Council in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women among District Executive Secretaries</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women among District Executive Secretaries</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_10">
           <common:Annotations>
@@ -7037,8 +7065,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women District Executive Secretaries in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women District Executive Secretaries in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women among Sector Executive Secretaries</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women among Sector Executive Secretaries</common:Description>
         </structure:Code>
         <structure:Code id="_L_RW_050501_11">
           <common:Annotations>
@@ -7065,36 +7093,8 @@
               <common:AnnotationType>RetiredSeries</common:AnnotationType>
             </common:Annotation>
           </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women Sector Executive Secretaries in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women Sector Executive Secretaries in local government</common:Description>
-        </structure:Code>
-        <structure:Code id="_L_RW_050501_12">
-          <common:Annotations>
-            <common:Annotation>
-              <common:AnnotationTitle>Indicator</common:AnnotationTitle>
-              <common:AnnotationType>Indicator</common:AnnotationType>
-              <common:AnnotationText xml:lang="en">5.5.1</common:AnnotationText>
-            </common:Annotation>
-            <common:Annotation>
-              <common:AnnotationTitle>IndicatorCode</common:AnnotationTitle>
-              <common:AnnotationType>IndicatorCode</common:AnnotationType>
-              <common:AnnotationText xml:lang="en">C050501</common:AnnotationText>
-            </common:Annotation>
-            <common:Annotation>
-              <common:AnnotationTitle>IndicatorTitle</common:AnnotationTitle>
-              <common:AnnotationType>IndicatorTitle</common:AnnotationType>
-              <common:AnnotationText xml:lang="en">Proportion of seats held by women in (a) national parliaments and (b) local governments</common:AnnotationText>
-            </common:Annotation>
-            <common:Annotation id="@SDMX">
-              <common:AnnotationType>ORDER</common:AnnotationType>
-              <common:AnnotationText xml:lang="en">1960</common:AnnotationText>
-            </common:Annotation>
-            <common:Annotation>
-              <common:AnnotationType>RetiredSeries</common:AnnotationType>
-            </common:Annotation>
-          </common:Annotations>
-          <common:Name xml:lang="en">Proportion of Women Cell Executive Secretaries in local government</common:Name>
-          <common:Description xml:lang="en">Proportion of Women Cell Executive Secretaries in local government</common:Description>
+          <common:Name xml:lang="en">Proportion of seats held by women among Cell Executive Secretaries</common:Name>
+          <common:Description xml:lang="en">Proportion of seats held by women among Cell Executive Secretaries</common:Description>
         </structure:Code>
         <structure:Code id="IC_GEN_MGTL">
           <common:Annotations>
